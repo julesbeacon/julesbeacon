@@ -14,7 +14,7 @@ Je crée des **sites web**, des **scripts FiveM** et des **outils pour développ
 
 <div align="center">
 
-<a href="https://beacon-mc.fr"><img width="100%" src="assets/project-beacon.svg" alt="Beacon, des sites vitrines sur mesure pour les serveurs Minecraft" /></a>
+<a href="https://beacon-mc.fr"><img width="100%" src="assets/project-beacon.svg?v=2" alt="Beacon, des sites vitrines sur mesure pour les serveurs Minecraft" /></a>
 
 Chaque site est fait à l'image du serveur, pour que les joueurs aient envie de le rejoindre.<br/>
 Exemples et contact sur **[beacon-mc.fr](https://beacon-mc.fr)**.
