@@ -5,7 +5,7 @@
 <rect x="66" y="8" width="12" height="96" fill="url(#beam)"/>
 <g transform="translate(46,98)"><path d="M26 0 52 13 26 26 0 13Z" fill="#ffd966"/><path d="M0 13 26 26V52L0 39Z" fill="#e0a526"/><path d="M52 13 26 26V52L52 39Z" fill="#b97f12"/></g>
 <text x="140" y="62" class="t">Beacon</text>
-<text x="140" y="94" class="d">Des sites vitrines pour les serveurs Minecraft : couleurs, logo et IP du serveur,</text>
-<text x="140" y="116" class="d">avec un aperçu gratuit avant de payer.</text>
+<text x="140" y="94" class="d">Des sites vitrines sur mesure pour les serveurs Minecraft : leurs couleurs,</text>
+<text x="140" y="116" class="d">leur logo, leur IP copiable en un clic. Faits pour donner envie de jouer.</text>
 <text x="140" y="148" class="l">beacon-mc.fr</text>
 </svg>
