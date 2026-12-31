@@ -34,6 +34,7 @@ Exemples et contact sur **[beacon-mc.fr](https://beacon-mc.fr)**.
 <h3 align="center">Activité</h3>
 
 <div align="center">
+  <img width="100%" src="assets/activity.svg" alt="Activité de Jules sur GitHub" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=senderidentifier&theme=tokyonight" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=senderidentifier&theme=tokyonight" />
 </div>
