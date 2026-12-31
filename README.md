@@ -1,10 +1,23 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:7C3AED&height=180&section=header&text=senderidentifier&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=D%C3%A9veloppeur%20FiveM%20%C2%B7%20Web%20%C2%B7%20Outils&descAlignY=60&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:7C3AED&height=180&section=header&text=Jules&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=D%C3%A9veloppeur%20web%20ind%C3%A9pendant&descAlignY=60&descSize=18" />
 
 <div align="center">
 
-Je crée des **scripts FiveM**, des **interfaces web** et des **outils pour développeurs**.
+Je crée des **sites web**, des **scripts FiveM** et des **outils pour développeurs**.
 
-<a href="https://discord.com/users/1555935862787936368"><img src="https://img.shields.io/badge/Discord-senderidentifier-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="https://beacon-mc.fr"><img src="https://img.shields.io/badge/Site-beacon--mc.fr-FFCC3D?style=for-the-badge&logoColor=1A1B27&labelColor=1A1B27" /></a>
+
+</div>
+
+<br/>
+
+<h3 align="center">Beacon : des sites pour serveurs Minecraft</h3>
+
+<div align="center">
+
+<a href="https://beacon-mc.fr"><img width="100%" src="assets/project-beacon.svg" alt="Beacon, des sites vitrines pour les serveurs Minecraft" /></a>
+
+Je fais des sites vitrines pour les serveurs Minecraft. Tu vois un aperçu de ton site avant de payer quoi que ce soit.<br/>
+Exemples et contact sur **[beacon-mc.fr](https://beacon-mc.fr)**.
 
 </div>
 
@@ -44,7 +57,7 @@ Je crée des **scripts FiveM**, des **interfaces web** et des **outils pour dév
 
 <a href="https://github.com/senderidentifier/architecture-reviewer"><img width="49%" src="assets/project-architecture-reviewer.svg" alt="architecture-reviewer" /></a> <a href="https://github.com/senderidentifier/architecture-visualizer"><img width="49%" src="assets/project-architecture-visualizer.svg" alt="architecture-visualizer" /></a>
 <a href="https://github.com/senderidentifier/ox-target-rework"><img width="49%" src="assets/project-ox-target-rework.svg" alt="ox-target-rework" /></a> <a href="https://github.com/senderidentifier/fivem-appearance-rework"><img width="49%" src="assets/project-fivem-appearance-rework.svg" alt="fivem-appearance-rework" /></a>
-<a href="https://github.com/senderidentifier/vodka-online"><img width="49%" src="assets/project-vodka-online.svg" alt="vodka-online" /></a> <a href="https://github.com/senderidentifier/vdl-analogic"><img width="49%" src="assets/project-vdl-analogic.svg" alt="vdl-analogic" /></a>
+<a href="https://github.com/senderidentifier/vodka-online"><img width="49%" src="assets/project-vodka-online.svg" alt="vodka-online" /></a>
 
 </div>
 
