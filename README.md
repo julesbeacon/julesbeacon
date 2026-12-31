@@ -4,7 +4,7 @@
 
 Je crée des **sites web**, des **scripts FiveM** et des **outils pour développeurs**.
 
-<a href="https://beacon-mc.fr"><img src="https://img.shields.io/badge/Site-beacon--mc.fr-FFCC3D?style=for-the-badge&logoColor=1A1B27&labelColor=1A1B27" /></a>
+<a href="https://beacon-mc.fr"><img src="https://img.shields.io/badge/Site-beacon--mc.fr-FFCC3D?style=for-the-badge&logoColor=1A1B27&labelColor=1A1B27" /></a> <a href="https://discord.com/users/1588176261598150799"><img src="https://img.shields.io/badge/Discord-Me%20contacter-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1A1B27" /></a>
 
 </div>
 
