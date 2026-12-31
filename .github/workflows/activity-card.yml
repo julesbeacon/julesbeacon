@@ -1,0 +1,30 @@
+# Remet à jour chaque jour la carte d'activité du profil, avec « Jules » à la place du pseudo.
+name: Carte d'activité
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Télécharger la carte et mettre le prénom
+        env:
+          OWNER: ${{ github.repository_owner }}
+          DISPLAY_NAME: Jules
+        run: |
+          curl -sf "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=${OWNER}&theme=tokyonight" -o /tmp/card.svg
+          grep -q "<svg" /tmp/card.svg
+          sed "s#>${OWNER}</text>#>${DISPLAY_NAME}</text>#g" /tmp/card.svg > assets/activity.svg
+      - name: Enregistrer si elle a changé
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity.svg
+          git diff --cached --quiet || git commit -m "Met à jour la carte d'activité" && git push
